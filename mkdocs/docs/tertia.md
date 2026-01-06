@@ -1,7 +1,7 @@
 ### What is a URL?
 
 A **URL** (Uniform Resource Locator) is the address used to locate a resource on the internet.  
-Example: `GET https://dummyjson.com:443/recipes?limit=10 HTTP/2`
+Example: {==`GET https://dummyjson.com:443/recipes?limit=10 HTTP/2`==}
 
 
 | Element            | Description                                                |

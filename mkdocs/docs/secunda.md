@@ -1,4 +1,4 @@
-ow I Created My MkDocs Documentation Site
+## How I Created My MkDocs Documentation Site
 
 ## Prerequisites
 Before starting, I made sure the following tools were installed
@@ -45,3 +45,23 @@ Before starting, I made sure the following tools were installed
     ```
 
 # Publish site to GitHub Pages
+
+1. Start the MkDocs development server
+    ```bash
+    git init
+    ```
+
+5. Start the MkDocs development server
+
+    Once inside the directory containing mkdocs.yml, I launched the live preview server:
+
+    ```bash
+    mkdocs serve
+    ```
+
+
+    ## How to update my MkDocs
+
+
+
+    ## How to Update my GitHub
