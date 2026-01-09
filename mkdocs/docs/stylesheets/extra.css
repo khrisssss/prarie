@@ -1,0 +1,83 @@
+/* Light mode */
+[data-md-color-scheme="default"] {
+    --md-code-bg-color: #e6f2ff; /* light blue */
+}
+
+/* DARK MODE ONLY */
+[data-md-color-scheme="slate"] {
+    --md-code-bg-color: #2b2b2b; /* medium gray */
+    --md-code-fg-color: #ffffff; /* white text for contrast */
+}
+
+/* Apply the variables */
+.md-typeset pre,
+.md-typeset code {
+    background-color: var(--md-code-bg-color);
+    color: var(--md-code-fg-color);
+}
+
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+    color: #d85757; /* light red example */
+}
+
+
+/* DARK MODE TITLES */  
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2,
+[data-md-color-scheme="slate"] .md-typeset h3,
+[data-md-color-scheme="slate"] .md-typeset h4,
+[data-md-color-scheme="slate"] .md-typeset h5,
+[data-md-color-scheme="slate"] .md-typeset h6 {
+    color: #ff8888; /* light red for dark mode */
+}
+
+
+
+/* DARK MODE OVERRIDE */
+[data-md-color-scheme="slate"] .animated-box {
+  background: #3a3a3a;        /* dark gray background */
+  border-color: #ff6666;      /* optional: red border for visibility */
+  color: #ffffff;             /* white text so it's readable */
+}
+/* Optional: adjust animation glow for dark mode */
+@keyframes pulse {
+  0%   { transform: scale(1);   box-shadow: 0 0 4px #ff6666; }
+  50%  { transform: scale(1.03); box-shadow: 0 0 10px #ff6666; }
+  100% { transform: scale(1);   box-shadow: 0 0 4px #ff6666; }
+}
+[data-md-color-scheme="slate"] .your-element {
+  animation: pulse 2s infinite;
+}
+
+
+/* Make note admonitions look like a simple boxed paragraph */
+.md-typeset .admonition.box,
+.md-typeset details.box {
+  border-radius: 10px;
+  border: 2px solid var(--md-primary-fg-color);
+  background: var(--md-default-bg-color);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Optional: soften the title styling so it feels like a paragraph, not a big alert box */
+.md-typeset .admonition.box > .admonition-title,
+.md-typeset details.box > summary {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.pink-box {
+  background: #ffeef6;        /* super light pink */
+  border: 2px solid #f7cfe2;  /* soft pink border */
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin: 1rem 0;
+}
+

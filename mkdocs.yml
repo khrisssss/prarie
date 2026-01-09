@@ -1,1 +1,94 @@
-site_name: My Docs
+site_name: Welcome to My Prairie MkDocs
+site_url: https://myprairiemkdocs.example.com
+site_description: Documentation for My Prairie MkDocs project
+site_author: Khrisly 
+docs_dir: mkdocs/docs
+theme:
+  name: material
+  font: 
+    text: Roboto
+    code: Red Hat Mono
+  icon:
+    logo: fontawesome/solid/heart
+  palette:
+    # Dark Mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Dark mode
+      primary: pink
+      accent: deep purple
+
+    # Light Mode
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Light mode
+      primary: pink
+      accent: deep orange
+
+  features:
+    - navigation.sections
+    - navigation.footer 
+    - toc.integrate
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.annotate
+    - content.code.copy
+
+
+##To put the emoji support    
+markdown_extensions:
+  - attr_list
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+##to put the task list support
+  - def_list
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+##For formatting options (adding highlights)
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tilde
+
+##To highlight code blocks
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:  ### for the diagrams using actor
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - admonition
+  - pymdownx.details
+
+
+### to add css
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+
+
+  #to add social media icons
+extra:
+  social:
+    - icon: simple/github
+      link: https://github.com/khrisssss
+
+copyright: Copyright &copy; 2026 Khrisly. Yeaaahhhh !!!!
+
+
+

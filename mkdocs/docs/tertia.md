@@ -1,6 +1,10 @@
+## What is the internet ?
+The Internet is a worldwide network of connected computer systems that rely on the TCP/IP protocol suite to enable communication between different networks and devices.
+
 ### What is a URL?
 
 A **URL** (Uniform Resource Locator) is the address used to locate a resource on the internet.  
+Most web browsers display the URL of a web page above the page in an address bar.
 Example: {==`GET https://dummyjson.com:443/recipes?limit=10 HTTP/2`==}
 
 
